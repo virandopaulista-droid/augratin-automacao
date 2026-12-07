@@ -1,0 +1,105 @@
+{
+  "week_start": "2026-12-14",
+  "status": "pending_approval",
+  "generated_at": "2026-12-07T03:24:22",
+  "posts": [
+    {
+      "date": "2026-12-14",
+      "weekday": "segunda",
+      "slot": "story",
+      "items": [
+        {
+          "file": "28.jpg",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "terca",
+      "slot": "story",
+      "items": [
+        {
+          "file": "Bom dia fotográfico instagram stories   (10).png",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "quarta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "50.mp4",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "quinta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "Bom dia fotográfico instagram stories   (3).png",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "sexta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "12.jpg",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "sexta",
+      "slot": "feed",
+      "items": [
+        {
+          "file": "IMG_3209.heic",
+          "folder": "2026/Maio 26",
+          "dish_tags": [
+            "salao"
+          ]
+        },
+        {
+          "file": "IMG_7398.heic",
+          "folder": "2026/Junho 26",
+          "dish_tags": [
+            "outro"
+          ]
+        },
+        {
+          "file": "IMG_3225.heic",
+          "folder": "2026/Maio 26",
+          "dish_tags": [
+            "salao"
+          ]
+        },
+        {
+          "file": "IMG_7455.heic",
+          "folder": "2026/Junho 26",
+          "dish_tags": [
+            "salao"
+          ]
+        },
+        {
+          "file": "IMG_3262.heic",
+          "folder": "2026/Maio 26",
+          "dish_tags": [
+            "sobremesa"
+          ]
+        }
+      ],
+      "caption_text": "🍽️ Se você procura o melhor lugar para almoçar em Santo Amaro, o AU GRATIN tem tudo pra te conquistar!\n\nAqui você encontra inúmeras opções no buffet, comida caseira preparada com carinho e sabores que deixam qualquer almoço muito mais especial...✨\n\n📍 Rua Amador Bueno, 771 – Santo Amaro\n⏰ Segunda a sexta, das 11h às 15h\n\n#restaurantesantoamaro #selfservicesp #comidacaseira #buffetsp #almocoespecial"
+    }
+  ]
+}
