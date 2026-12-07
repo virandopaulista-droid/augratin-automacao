@@ -1,0 +1,78 @@
+{
+  "week_start": "2026-12-07",
+  "status": "pending_approval",
+  "generated_at": "2026-12-07T03:24:21",
+  "posts": [
+    {
+      "date": "2026-12-07",
+      "weekday": "segunda",
+      "slot": "story",
+      "items": [
+        {
+          "file": "27.jpg",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "terca",
+      "slot": "story",
+      "items": [
+        {
+          "file": "Bom dia fotográfico instagram stories   (6).png",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": "quarta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "5.jpg",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "quinta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "Bom dia fotográfico instagram stories   (3).png",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "sexta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "12.jpg",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "sexta",
+      "slot": "reel",
+      "items": [
+        {
+          "file": "Fazendo o suflê de espinafre.mp4",
+          "folder": "Fevereiro 26",
+          "drive_folder_id": "1cKeiwn67pOm4ZW7JL1HFcs7AMH_9uDD1",
+          "dish_tags": [
+            "preparo"
+          ]
+        }
+      ],
+      "caption_text": "🍽️ Se você procura o melhor lugar para almoçar em Santo Amaro, o AU GRATIN tem tudo pra te conquistar!\n\nAqui você encontra inúmeras opções no buffet, comida caseira preparada com carinho e sabores que deixam qualquer almoço muito mais especial...✨\n\n📍 Rua Amador Bueno, 771 – Santo Amaro\n⏰ Segunda a sexta, das 11h às 15h\n\n#restaurantesantoamaro #selfservicesp #comidacaseira #buffetsp #almocoespecial"
+    }
+  ]
+}
